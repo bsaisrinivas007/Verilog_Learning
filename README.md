@@ -19,3 +19,4 @@ It is expected to have an Ubuntu system with GTKWave, Icarus Verilog, and VS Cod
 12. [Up/Down Counter](./up_down_counter/)
 13. [function and task](./function_task/)
 14. [4 bit Ripple Counter](./Riple_counterr/)
+15. [two bit multiplication](./multiplication_2bit/)
